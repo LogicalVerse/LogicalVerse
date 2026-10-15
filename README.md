@@ -1,126 +1,101 @@
 <div align="center">
 
-# Hey there, I'm Ayush Verma 👋
+# Ayush Verma
 
-**MS Computer Science @ Columbia University** · Builder · Researcher · Competitive Programmer
+**Software Engineer · AI Systems & Full-Stack Development**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/integralayush)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/LogicalVerse)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/LogicalVerse)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-0312-7000)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:av3334@columbia.edu)
+M.S. Computer Science, Columbia University · New York, NY
+
+[LinkedIn](https://www.linkedin.com/in/integralayush) · [Google Scholar](https://scholar.google.com/citations?user=fVd9aUQAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-0312-7000) · [Email](mailto:av3334@columbia.edu)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+I build AI agents, full-stack products, and cloud services. My work spans customer discovery and product development, agent orchestration, and research on efficient language-model fine-tuning.
 
-- 🎓 **MS in CS** at **Columbia University** (Expected Dec 2026), **B.Tech CS** from **NSUT Delhi**
-- 🛠 Recently interned at **Battery Smart** — full-stack microservices, real-time asset tracking, 5k+ daily updates
-- 🔬 Researched at **IIT Roorkee** — secure IoV framework with Hashgraph & anomaly detection at 94% accuracy
-- 🧠 Passionate about **ML systems**, **distributed backends**, and **competitive programming**
-- 🏆 **AIR 30** — Amazon ML Challenge 2024 · **Global Rank 1627** — Google Code Jam 2023
-- 📄 Published & presented at **IEEE FRUCT 2024** (Finland), **IEEE WINCOM 2024** (London), **Springer International Journal of Information Security**, and **IEEE ITNAC** (Australia)
-- ⚡ Rated **Specialist** on Codeforces
+I'm completing my **M.S. in Computer Science at Columbia University**, graduating in **December 2026**, and hold a B.Tech. in Computer Science from **NSUT, Delhi**.
 
----
+**Open to full-time software engineering, applied AI, and ML engineering roles starting January 2027.**
 
-### 🚀 Featured Projects
+## Experience
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Spindle · Co-Founder & Founding Engineer**  
+*May – August 2026*
 
-**🤖 [AutoMode: Dynamic Layer-Wise Fine-Tuning](https://github.com/LogicalVerse)**
+Co-founded an AI copilot for fashion designers, building multimodal workflows for design creation, tech-pack documentation, and product lifecycle tasks. Built retrieval and persistent memory in Supabase, with source and version tracking, human approvals, rate limits, and token-cost controls. Led customer discovery with teams at five companies and deployed Dockerized services on AWS through GitHub Actions.
 
-A hybrid fine-tuning framework that bridges LoRA efficiency and Full Fine-Tuning expressiveness. Dynamically switches Transformer layers between modes based on gradient importance scores.
+**Columbia University, Creative Machines Lab · Research Assistant**  
+*February – May 2026*
 
-- 📈 **+5.2%** accuracy over standard LoRA
-- ⚡ **39.1% faster** than Full Fine-Tuning
-- Evaluated on GLUE & GSM8K across BERT, RoBERTa, Gemma-2B
+Developed **AutoMode** under Prof. Hod Lipson, exploring how to allocate LoRA and direct base-weight updates dynamically during fine-tuning. Evaluated the approach across Gemma and Qwen models against parameter-efficient and full fine-tuning baselines.
 
-`PyTorch` `Transformers` `LoRA` `GLUE` `GSM8K`
+**Battery Smart · Full-Stack Software Engineer, Full-Time Co-op**  
+*February – July 2025*
 
-</td>
-<td width="50%" valign="top">
+Shipped React/TypeScript interfaces and Node.js APIs across three internal platforms. Built asset-upload tools, QR-based verification, reconciliation workflows, and operational dashboards.
 
-**🌐 [The Friend Request](https://github.com/LogicalVerse)**
+## Selected Work
 
-A production-grade 7-service microservices backend deployed on GCP, with event-driven architecture and secure auth.
+### AutoMode — Efficient Language-Model Fine-Tuning
 
-- ☁️ Deployed on **GCP Cloud Run** via Docker
-- 🔐 Firebase Auth + GCP Pub/Sub async workflows
-- 🗄️ MySQL on Cloud SQL with private VPC networking
+A PyTorch framework that dynamically switches attention projections between LoRA adapters and direct base-weight updates using RMS gradient-norm scores.
 
-`FastAPI` `Docker` `GCP` `Firebase` `React` `TypeScript`
+- **73.49% vs. 69.07% GSM8K maj@3 accuracy** on Gemma-2-9B: a **4.42 percentage-point improvement** over LoRA r=32, evaluated across three seeds.
+- **30.26 GB vs. 60.44 GB peak GPU memory** compared with full fine-tuning, with training time comparable to LoRA.
+- Benchmarked across Gemma-2-2B/9B and Qwen2.5-3B-Instruct, including DoRA, AdaLoRA, and LISA-style baselines.
 
-</td>
-</tr>
-</table>
+`Python` `PyTorch` `Transformers` `LoRA` `Model Evaluation`
 
----
+### [Agent HQ — AI Code Review & Repair](https://github.com/BuildathonAgentHQ/HQ)
 
-### 🛠 Tech Stack
+Built with a four-person team at a buildathon. Six Claude-powered agents handle review, fixes, tests, security, refactoring, and documentation.
 
-**Languages**
+I developed the core orchestrator, streamed agent output over WebSockets, and built a dependency-aware scheduler. Defined 15 shared Pydantic contracts to support parallel development across the team.
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+`Python` `FastAPI` `Claude API` `WebSockets` `Next.js` `TypeScript`
 
-**Frontend & Backend**
+### [Formly — On-Device AI Fitness Coach](https://github.com/LogicalVerse/Formly-AI-Gym-Bro)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+Built an Android fitness coach in 24 hours at a Snapdragon Hackathon. Tracks 33 body landmarks at 30+ FPS, counts repetitions, and scores exercise form on-device. Integrates Gemini-based visual feedback and spoken coaching cues.
 
-**Databases & Infrastructure**
+`Kotlin` `Jetpack Compose` `MediaPipe` `Snapdragon NPU` `Gemini`
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+### The Friend Request — Distributed Microservices Backend
 
-**ML / AI**
+Designed seven independently deployable FastAPI services on GCP Cloud Run. Used API Gateway and Firebase Auth for access, Pub/Sub for asynchronous messaging, and Cloud SQL behind private VPC networking.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+`FastAPI` `Docker` `GCP` `Pub/Sub` `MySQL` `Firebase Auth`
 
----
+## Research
 
-### 📊 GitHub Stats
+My research spans efficient LLM fine-tuning and secure distributed systems.
 
-<div align="center">
+- **The Weights Must Flow: Dynamically Shifting Between LoRA and Base Updates for Efficient Fine-Tuning** — AAAI-27 submission, Phase 2 review as of October 2026.
+- **Pseudonym Shuffling-Driven Blockchain and Autoencoder-Based Secure E-Healthcare Data Management** — Springer, International Journal of Information Security, 2025.
+- **A Multilayered Trusted and Secure Surveillance with Frame Encoding, ML, and Hashgraph** — IEEE WINCOM, 2024.
+- **Towards WRSN Security: Probabilistic Approach for Malicious Node Identification** — IEEE ITNAC, 2024.
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=LogicalVerse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LogicalVerse&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+[Google Scholar](https://scholar.google.com/citations?user=fVd9aUQAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-0312-7000)
 
-</div>
+## Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C++, SQL, Kotlin |
+| AI & ML | PyTorch, Transformers, LoRA/QLoRA/DoRA, RAG, agent orchestration, model evaluation, MediaPipe |
+| Applications | React, Next.js, FastAPI, Node.js, Express.js, REST APIs, WebSockets |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, Supabase |
+| Cloud & Delivery | AWS, GCP, Docker, GitHub Actions CI/CD |
+
+## Competitive Programming
+
+- **India Rank 30** — Amazon ML Challenge 2024
+- **Global Rank 1627** — Google Code Jam 2023
+- **Specialist** — [Codeforces](https://codeforces.com/profile/LogicalVerse)
+
+[LeetCode](https://leetcode.com/LogicalVerse) · [Codeforces](https://codeforces.com/profile/LogicalVerse)
 
 ---
 
-### 🏆 Highlights
-
-| 🥇 Achievement | 📍 Details |
-|---|---|
-| All India Rank **#30** | Amazon ML Challenge 2024 |
-| Global Rank **#1627** | Google Code Jam Farewell Round A 2023 |
-| **Specialist** | Codeforces |
-| IEEE Publication | FRUCT 2024, Finland |
-| IEEE Publication | WINCOM 2024, London |
-| IEEE Publication | ITNAC 2024, Australia |
-| Springer Publication| International Journal of Information Security |
-
----
-
-<div align="center">
-
-*"Logic will get you from A to B. Imagination will take you everywhere."*
-
-![Visitor Count](https://komarev.com/ghpvc/?username=LogicalVerse&color=6366f1&style=flat-square&label=Profile+Views)
-
-</div>
+Interested in AI systems, developer tools, or bringing research into products? [Get in touch](mailto:av3334@columbia.edu).
